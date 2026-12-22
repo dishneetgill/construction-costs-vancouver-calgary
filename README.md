@@ -51,7 +51,7 @@ Open the notebook in Google Colab. No setup is needed: it downloads the data fro
 
 [Open in Colab](https://colab.research.google.com/github/dishneetgill/construction-costs-vancouver-calgary/blob/main/construction_costs_analysis.ipynb)
 
-Then choose **Runtime → Run all**.
+**Run all**
 
 ## Files
 
