@@ -49,15 +49,15 @@ It started as a team project for STAT 305 (Introduction to Big Data Analysis) at
 
 Open the notebook in Google Colab. No setup is needed: it downloads the data from Statistics Canada automatically.
 
-[Open in Colab](https://colab.research.google.com/github/dishneetgill/construction-costs-vancouver-calgary/blob/main/construction_costs_analysis.ipynb)
+[Open in Colab](https://colab.research.google.com/github/dishneetgill/construction-costs-vancouver-calgary/blob/main/revised_portfolio_version.ipynb)
 
-**Run all**
+ **Runtime → Run all**.
 
 ## Files
 
 | File | What it is |
 |---|---|
-| `construction_costs_analysis.ipynb` | The revised portfolio version |
+| `revised_portfolio_version.ipynb` | My revised portfolio version |
 | `original_team_version.ipynb` | The original team project, unchanged |
 
 ## Built with
@@ -70,5 +70,4 @@ Python, pandas, matplotlib, SciPy, statsmodels and Google Colab.
 - **Portfolio revisions:** Dishneet Gill, December 2026.
 
 ## AI acknowledgement
-
-ChatGPT helped with parts of the original code. Claude gave feedback on the portfolio revisions.
+Claude helped with parts of the original and revised code.
