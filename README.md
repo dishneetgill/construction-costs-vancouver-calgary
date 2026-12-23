@@ -70,4 +70,4 @@ Python, pandas, matplotlib, SciPy, statsmodels and Google Colab.
 - **Portfolio revisions:** Dishneet Gill, December 2026.
 
 ## AI acknowledgement
-AI tools: ChatGPT helped with parts of the original code. Claude (Anthropic) helped with the portfolio revisions.
+Claude helped with some parts of original and revised code. 
